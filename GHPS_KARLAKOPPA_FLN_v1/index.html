@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GHPS KARLAKOPPA - FLN Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="school">🏫 GHPS KARLAKOPPA</div>
+  <div class="sub">FLN Assessment Portal</div>
+</header>
+
+<nav>
+  <button onclick="showPage('dashboard')">ಮುಖಪುಟ</button>
+  <button onclick="showPage('students')">ವಿದ್ಯಾರ್ಥಿಗಳು</button>
+  <button onclick="showPage('assessment')">ಮೌಲ್ಯಮಾಪನ</button>
+  <button onclick="showPage('reports')">ವರದಿಗಳು</button>
+</nav>
+
+<main>
+<section id="dashboard" class="page active">
+  <h2>ಸ್ವಾಗತ 🙏</h2>
+  <div class="cards">
+    <div class="card"><b id="studentCount">0</b><span>ವಿದ್ಯಾರ್ಥಿಗಳು</span></div>
+    <div class="card"><b id="assessmentCount">0</b><span>ಮೌಲ್ಯಮಾಪನಗಳು</span></div>
+  </div>
+  <p class="note">GHPS KARLAKOPPA FLN Assessment Portal</p>
+</section>
+
+<section id="students" class="page">
+  <h2>ವಿದ್ಯಾರ್ಥಿ ನೋಂದಣಿ</h2>
+  <form id="studentForm">
+    <input id="name" placeholder="ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು" required>
+    <select id="className" required>
+      <option value="">ತರಗತಿ ಆಯ್ಕೆಮಾಡಿ</option>
+      <option>1</option><option>2</option><option>3</option>
+      <option>4</option><option>5</option>
+    </select>
+    <input id="roll" placeholder="ಕ್ರಮ ಸಂಖ್ಯೆ">
+    <button type="submit">ವಿದ್ಯಾರ್ಥಿ ಸೇರಿಸಿ</button>
+  </form>
+  <input id="studentSearch" class="search" placeholder="🔎 ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಹುಡುಕಿ" oninput="renderStudents()">
+  <div id="studentList"></div>
+</section>
+
+<section id="assessment" class="page">
+  <h2>FLN ಮೌಲ್ಯಮಾಪನ</h2>
+  <form id="assessmentForm">
+    <select id="studentSelect" required><option value="">ವಿದ್ಯಾರ್ಥಿ ಆಯ್ಕೆಮಾಡಿ</option></select>
+    <label>ಓದುವಿಕೆ / Reading</label>
+    <select id="reading"><option>ಪ್ರಾರಂಭಿಕ</option><option>ಅಭಿವೃದ್ಧಿ</option><option>ಸಾಧನೆ</option></select>
+    <label>ಬರೆಯುವಿಕೆ / Writing</label>
+    <select id="writing"><option>ಪ್ರಾರಂಭಿಕ</option><option>ಅಭಿವೃದ್ಧಿ</option><option>ಸಾಧನೆ</option></select>
+    <label>ಗಣಿತ / Numeracy</label>
+    <select id="numeracy"><option>ಪ್ರಾರಂಭಿಕ</option><option>ಅಭಿವೃದ್ಧಿ</option><option>ಸಾಧನೆ</option></select>
+    <button type="submit">ಮೌಲ್ಯಮಾಪನ ಉಳಿಸಿ</button>
+  </form>
+</section>
+
+<section id="reports" class="page">
+  <h2>ವರದಿಗಳು</h2>
+  <input id="reportSearch" class="search" placeholder="🔎 ಹೆಸರು ಹುಡುಕಿ" oninput="renderReports()">
+  <div id="reportList"></div>
+</section>
+</main>
+
+<footer>© GHPS KARLAKOPPA | FLN Portal</footer>
+<script src="script.js"></script>
+</body>
+</html>
