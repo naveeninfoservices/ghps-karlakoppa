@@ -1,1 +1,23 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHPS KARLAKOPPA</title>
+
+    <meta http-equiv="refresh"
+    content="0; url=GHPS_KARLAKOPPA_FLN_v1/">
+</head>
+<body>
+    <h1>GHPS KARLAKOPPA</h1>
+    <p>Welcome to our school website.</p>
+
+    <p>
+      <a href="GHPS_KARLAKOPPA_FLN_v1/">
+        Click here to open our school website
+      </a>
+    </p>
+</body>
+</html>
+
